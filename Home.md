@@ -22,3 +22,15 @@ https://youtu.be/3X__DaWC3mY?t=3546
 ### Drive Page
 
 https://youtu.be/3X__DaWC3mY?t=4781
+
+### Sidebar && Protected Routes
+
+https://youtu.be/3X__DaWC3mY?t=6354
+
+### Header
+
+https://youtu.be/3X__DaWC3mY?t=7874
+
+### Drive Page Detail
+
+https://youtu.be/3X__DaWC3mY?t=9093
